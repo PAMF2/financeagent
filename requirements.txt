@@ -1,0 +1,8 @@
+fastapi
+google-adk
+google-generativeai
+gspread
+google-auth
+python-dotenv
+requests
+uvicorn
